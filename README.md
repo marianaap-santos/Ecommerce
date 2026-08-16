@@ -1,6 +1,6 @@
 # E-commerce Sales Analytics
 
-## 📌 Sobre o projeto
+## Sobre o projeto
 
 Projeto de análise de dados de um e-commerce desenvolvido
 com Databricks.
@@ -8,11 +8,11 @@ com Databricks.
 O objetivo é analisar vendas, clientes, produtos e receita
 para gerar indicadores que apoiem decisões de negócio.
 
-## 🏗️ Arquitetura
+## Arquitetura
 
 CSV → Bronze → Silver → Gold → Dashboard
 
-## 🛠️ Tecnologias
+## Tecnologias
 
 - Databricks
 - PySpark
@@ -20,7 +20,7 @@ CSV → Bronze → Silver → Gold → Dashboard
 - Delta Lake
 - Git/GitHub
 
-## 📊 Principais KPIs
+## Principais KPIs
 
 - Receita total
 - Número de pedidos
@@ -30,5 +30,5 @@ CSV → Bronze → Silver → Gold → Dashboard
 - Top 10 produtos
 - Top 10 clientes
 
-## 📈 Dashboard
+## Dashboard
 [🔗 E-commerce Sales Analytics](https://dbc-fc090a55-be52.cloud.databricks.com/dashboardsv3/01f199b2fc801572912cbb0a5854d10c/published?o=1683432374804772)
